@@ -30,6 +30,7 @@ import { MessagesModule } from './messages/messages.module';
 import { UploadModule } from './upload/upload.module';
 import { CloudinaryModule } from './cloudinary/cloudinary.module';
 import { ImagesModule } from './images/images.module';
+import { HealthModule } from './health/health.module';
 
 @Module({
   imports: [
@@ -112,6 +113,7 @@ import { ImagesModule } from './images/images.module';
     UploadModule,       // File upload functionality
     CloudinaryModule,   // Cloudinary image upload configuration
     ImagesModule,       // Image management with Cloudinary + Postgres
+    HealthModule,       // Health check endpoint for deployment monitoring
     
   ],
   controllers: [],
